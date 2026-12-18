@@ -1,0 +1,13 @@
+{
+  "name": "fountain",
+  "image": "fountain.png",
+  "cellW": 227,
+  "cellH": 220,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.6861
+  ]
+}

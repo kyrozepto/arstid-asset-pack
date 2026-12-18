@@ -1,0 +1,13 @@
+{
+  "name": "ladder",
+  "image": "ladder.png",
+  "cellW": 53,
+  "cellH": 255,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5571,
+    0.9351
+  ]
+}

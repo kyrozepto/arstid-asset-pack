@@ -1,0 +1,2849 @@
+{
+ "pxPerUnit": 30,
+ "sheets": [
+  {
+   "path": "environment/trees/countryside/tree.png",
+   "cellW": 157,
+   "cellH": 189,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4782,
+    0.9162
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/trees/countryside/tree-autumn.png",
+   "cellW": 163,
+   "cellH": 189,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5172,
+    0.917
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/trees/countryside/pine.png",
+   "cellW": 106,
+   "cellH": 168,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5012,
+    0.9493
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/bush.png",
+   "cellW": 71,
+   "cellH": 59,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4742,
+    0.8004
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/rock-small.png",
+   "cellW": 31,
+   "cellH": 25,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.6697
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/rock-large.png",
+   "cellW": 82,
+   "cellH": 67,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5272,
+    0.6136
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/stump.png",
+   "cellW": 46,
+   "cellH": 44,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.6445
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/haystack.png",
+   "cellW": 68,
+   "cellH": 83,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7218
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/barrel.png",
+   "cellW": 32,
+   "cellH": 45,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7812
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/crate.png",
+   "cellW": 45,
+   "cellH": 51,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7099
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/lamp.png",
+   "cellW": 29,
+   "cellH": 94,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8974
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/signpost.png",
+   "cellW": 100,
+   "cellH": 73,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4582,
+    0.8988
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/cattail.png",
+   "cellW": 27,
+   "cellH": 50,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5348,
+    0.7845
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/mushrooms.png",
+   "cellW": 20,
+   "cellH": 18,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.3756,
+    0.717
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/flowers.png",
+   "cellW": 26,
+   "cellH": 23,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6549
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/countryside/clover.png",
+   "cellW": 28,
+   "cellH": 24,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5794,
+    0.6744
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/grass.png",
+   "cellW": 22,
+   "cellH": 31,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7679
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/rocks/countryside/waystone.png",
+   "cellW": 73,
+   "cellH": 100,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7703
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/house.png",
+   "cellW": 189,
+   "cellH": 219,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.772
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/house-red.png",
+   "cellW": 189,
+   "cellH": 219,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.772
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/tower.png",
+   "cellW": 149,
+   "cellH": 314,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5336,
+    0.8579
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/stall.png",
+   "cellW": 149,
+   "cellH": 146,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5461,
+    0.7314
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/pillar.png",
+   "cellW": 67,
+   "cellH": 159,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5237,
+    0.8711
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/arch.png",
+   "cellW": 294,
+   "cellH": 151,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.4836
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/mill.png",
+   "cellW": 234,
+   "cellH": 218,
+   "frames": 8,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.5
+   ],
+   "animated": true
+  },
+  {
+   "path": "fx/ambient/butterfly.png",
+   "cellW": 19,
+   "cellH": 16,
+   "frames": 2,
+   "rows": 1,
+   "pivot": [
+    0.4855,
+    0.5536
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/merchant.png",
+   "cellW": 72,
+   "cellH": 92,
+   "frames": 8,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.8541
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/trees/countryside/birch.png",
+   "cellW": 136,
+   "cellH": 177,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4994,
+    0.9168
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/trees/countryside/willow.png",
+   "cellW": 162,
+   "cellH": 177,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5016,
+    0.9032
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/trees/countryside/orchard.png",
+   "cellW": 132,
+   "cellH": 146,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5274,
+    0.9314
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/fern.png",
+   "cellW": 54,
+   "cellH": 38,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4899,
+    0.6865
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/lavender.png",
+   "cellW": 33,
+   "cellH": 35,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5163,
+    0.713
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/wheat.png",
+   "cellW": 36,
+   "cellH": 42,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4895,
+    0.8033
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/moss-rock.png",
+   "cellW": 87,
+   "cellH": 68,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.6401
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/fallen-log.png",
+   "cellW": 98,
+   "cellH": 57,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5097,
+    0.6825
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/well.png",
+   "cellW": 118,
+   "cellH": 121,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7932
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/cart.png",
+   "cellW": 89,
+   "cellH": 93,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.532,
+    0.6793
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/bench.png",
+   "cellW": 76,
+   "cellH": 78,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7493
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/laundry.png",
+   "cellW": 121,
+   "cellH": 98,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7946
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/broken-pillar.png",
+   "cellW": 72,
+   "cellH": 79,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4295,
+    0.6812
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/garden-house.png",
+   "cellW": 194,
+   "cellH": 220,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.515,
+    0.7646
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/beehive.png",
+   "cellW": 42,
+   "cellH": 58,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7588
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/ladder.png",
+   "cellW": 53,
+   "cellH": 255,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5571,
+    0.9351
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/old-pier.png",
+   "cellW": 87,
+   "cellH": 103,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.492,
+    0.7593
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/noticeboard.png",
+   "cellW": 96,
+   "cellH": 114,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4915,
+    0.7898
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/stone-outcrop.png",
+   "cellW": 97,
+   "cellH": 86,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5216,
+    0.6492
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/ore-vein.png",
+   "cellW": 101,
+   "cellH": 75,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.472,
+    0.666
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/rubble.png",
+   "cellW": 77,
+   "cellH": 46,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4308,
+    0.5217
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/herb-patch.png",
+   "cellW": 45,
+   "cellH": 43,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4413,
+    0.6711
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/slate-outcrop.png",
+   "cellW": 72,
+   "cellH": 78,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4904,
+    0.6184
+   ],
+   "animated": false
+  },
+  {
+   "path": "characters/townsfolk/swordsman-master.png",
+   "cellW": 75,
+   "cellH": 90,
+   "frames": 8,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.8647
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/mage-guide.png",
+   "cellW": 122,
+   "cellH": 101,
+   "frames": 20,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.777
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/novice/dagger.png",
+   "cellW": 146,
+   "cellH": 126,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7167
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/swordsman/sword.png",
+   "cellW": 150,
+   "cellH": 139,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.4967,
+    0.693
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/mage/staff.png",
+   "cellW": 151,
+   "cellH": 137,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6916
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/bosses/old-mortar.png",
+   "cellW": 150,
+   "cellH": 160,
+   "frames": 46,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7783
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/bosses/echo-of-old-mortar.png",
+   "cellW": 150,
+   "cellH": 160,
+   "frames": 46,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7783
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/chapel-wall.png",
+   "cellW": 129,
+   "cellH": 139,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5469,
+    0.7904
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/fallen-arch.png",
+   "cellW": 122,
+   "cellH": 54,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4848,
+    0.5829
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/low-wall-a.png",
+   "cellW": 35,
+   "cellH": 57,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5347,
+    0.6708
+   ],
+   "animated": false
+  },
+  {
+   "path": "monsters/field/mortar-mite.png",
+   "cellW": 67,
+   "cellH": 59,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6084
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/gauge-sentinel.png",
+   "cellW": 78,
+   "cellH": 93,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5064,
+    0.7735
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/rocks/countryside/cairn.png",
+   "cellW": 51,
+   "cellH": 47,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4666,
+    0.7102
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/hedge-a.png",
+   "cellW": 50,
+   "cellH": 51,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4839,
+    0.7739
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/gate.png",
+   "cellW": 72,
+   "cellH": 84,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7408
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/plank-bridge.png",
+   "cellW": 121,
+   "cellH": 92,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.5923
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/smock-v2.png",
+   "cellW": 73,
+   "cellH": 78,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7586
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/hen.png",
+   "cellW": 40,
+   "cellH": 37,
+   "frames": 6,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6638
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/cottage.png",
+   "cellW": 200,
+   "cellH": 218,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7485
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/bakery.png",
+   "cellW": 288,
+   "cellH": 325,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7317
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/long-house.png",
+   "cellW": 287,
+   "cellH": 299,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7182
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/corner-house.png",
+   "cellW": 351,
+   "cellH": 303,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.666
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/barn.png",
+   "cellW": 279,
+   "cellH": 288,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7317
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/granary.png",
+   "cellW": 155,
+   "cellH": 183,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7676
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/well-house.png",
+   "cellW": 201,
+   "cellH": 187,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6737
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/dovecote.png",
+   "cellW": 97,
+   "cellH": 192,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.8604
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/smithy.png",
+   "cellW": 161,
+   "cellH": 197,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7667
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/anvil.png",
+   "cellW": 40,
+   "cellH": 45,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7604
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/quench-barrel.png",
+   "cellW": 29,
+   "cellH": 38,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7611
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/grindstone.png",
+   "cellW": 40,
+   "cellH": 43,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7109
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/dry-wall.png",
+   "cellW": 75,
+   "cellH": 70,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6632
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/countryside/hedge.png",
+   "cellW": 102,
+   "cellH": 86,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.711
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/picket.png",
+   "cellW": 71,
+   "cellH": 73,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6991
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/rail-fence.png",
+   "cellW": 76,
+   "cellH": 76,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.697
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/countryside/rose-trellis.png",
+   "cellW": 75,
+   "cellH": 100,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.8114
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/woodpile.png",
+   "cellW": 91,
+   "cellH": 82,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6495
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/trough.png",
+   "cellW": 56,
+   "cellH": 54,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6556
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/countryside/cabbages.png",
+   "cellW": 34,
+   "cellH": 31,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4655,
+    0.5821
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/leeks.png",
+   "cellW": 35,
+   "cellH": 37,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4934,
+    0.7124
+   ],
+   "animated": false
+  },
+  {
+   "path": "characters/creatures/cat.png",
+   "cellW": 33,
+   "cellH": 38,
+   "frames": 6,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6758
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/dove.png",
+   "cellW": 30,
+   "cellH": 25,
+   "frames": 4,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7416
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/shepherd-hut.png",
+   "cellW": 130,
+   "cellH": 159,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.748
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/sheep.png",
+   "cellW": 55,
+   "cellH": 49,
+   "frames": 20,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7705
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/hay-rack.png",
+   "cellW": 62,
+   "cellH": 64,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6982
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/countryside/flax.png",
+   "cellW": 20,
+   "cellH": 32,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5971,
+    0.7859
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/barley.png",
+   "cellW": 22,
+   "cellH": 32,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5402,
+    0.7842
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/fruit-crates.png",
+   "cellW": 62,
+   "cellH": 54,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6451
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/trees/countryside/giant-tree.png",
+   "cellW": 311,
+   "cellH": 414,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5068,
+    0.798
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/moss-boulder.png",
+   "cellW": 77,
+   "cellH": 76,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.526,
+    0.6634
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/countryside/stepping-stone.png",
+   "cellW": 38,
+   "cellH": 22,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5216,
+    0.5183
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/mooring-post.png",
+   "cellW": 37,
+   "cellH": 42,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.2345,
+    0.7802
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/rope-coil.png",
+   "cellW": 35,
+   "cellH": 27,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.447,
+    0.5865
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/tool-rack.png",
+   "cellW": 46,
+   "cellH": 59,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.765
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/countryside/crew-tent.png",
+   "cellW": 129,
+   "cellH": 105,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.6307
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/meal-fire.png",
+   "cellW": 96,
+   "cellH": 59,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5526,
+    0.579
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/countryside/lily-pads.png",
+   "cellW": 56,
+   "cellH": 36,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.5067
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/duck.png",
+   "cellW": 36,
+   "cellH": 31,
+   "frames": 6,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.5605
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/countryside/nettles.png",
+   "cellW": 27,
+   "cellH": 29,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5883,
+    0.8079
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/countryside/camp-kettle.png",
+   "cellW": 37,
+   "cellH": 44,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5031,
+    0.6686
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/countryside/weapon-rack.png",
+   "cellW": 65,
+   "cellH": 88,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.772
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/countryside/brazier.png",
+   "cellW": 31,
+   "cellH": 53,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5643,
+    0.8071
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/oven.png",
+   "cellW": 95,
+   "cellH": 128,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5277,
+    0.813
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/rack.png",
+   "cellW": 56,
+   "cellH": 72,
+   "frames": 2,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8174
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/interiors/table.png",
+   "cellW": 66,
+   "cellH": 59,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5383,
+    0.6232
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/counter.png",
+   "cellW": 81,
+   "cellH": 60,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7178
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/sacks.png",
+   "cellW": 39,
+   "cellH": 42,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4772,
+    0.6067
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/ladder.png",
+   "cellW": 36,
+   "cellH": 114,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4359,
+    0.8969
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/stool.png",
+   "cellW": 27,
+   "cellH": 32,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4228,
+    0.6282
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/bin.png",
+   "cellW": 50,
+   "cellH": 57,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4686,
+    0.7772
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/hearth.png",
+   "cellW": 55,
+   "cellH": 109,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4943,
+    0.8216
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/loom.png",
+   "cellW": 76,
+   "cellH": 86,
+   "frames": 4,
+   "rows": 1,
+   "pivot": [
+    0.5042,
+    0.7381
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/interiors/bed.png",
+   "cellW": 61,
+   "cellH": 64,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4881,
+    0.6585
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/desk.png",
+   "cellW": 64,
+   "cellH": 58,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.6545
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/chest.png",
+   "cellW": 40,
+   "cellH": 41,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7227
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/crates.png",
+   "cellW": 41,
+   "cellH": 53,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5085,
+    0.7365
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/interiors/casks.png",
+   "cellW": 70,
+   "cellH": 59,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7169
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/interiors/stairs.png",
+   "cellW": 107,
+   "cellH": 168,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5816,
+    0.8712
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/trees/countryside/timber-sapling.png",
+   "cellW": 69,
+   "cellH": 70,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.3098,
+    0.7383
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/vellmoor/tenement.png",
+   "cellW": 481,
+   "cellH": 600,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5004,
+    0.7797
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/vellmoor/shop-a.png",
+   "cellW": 362,
+   "cellH": 483,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7918
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/vellmoor/inn-a.png",
+   "cellW": 468,
+   "cellH": 538,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.754
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/vellmoor/lamp-standard.png",
+   "cellW": 24,
+   "cellH": 114,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.9291
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/handcart.png",
+   "cellW": 88,
+   "cellH": 99,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5676,
+    0.613
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/crates.png",
+   "cellW": 52,
+   "cellH": 57,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.548,
+    0.7532
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/sacks.png",
+   "cellW": 42,
+   "cellH": 39,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5557,
+    0.7171
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/statue.png",
+   "cellW": 58,
+   "cellH": 117,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8383
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/urn.png",
+   "cellW": 36,
+   "cellH": 58,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4722,
+    0.8212
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/vellmoor/fountain.png",
+   "cellW": 227,
+   "cellH": 220,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.6861
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/kiosk.png",
+   "cellW": 70,
+   "cellH": 120,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.826
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/vellmoor/flower-tub.png",
+   "cellW": 38,
+   "cellH": 41,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7284
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/pump.png",
+   "cellW": 50,
+   "cellH": 71,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5678,
+    0.694
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/long-table.png",
+   "cellW": 133,
+   "cellH": 75,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.603
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/vellmoor/market-stall-a.png",
+   "cellW": 132,
+   "cellH": 144,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7585
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/vellmoor/banner.png",
+   "cellW": 39,
+   "cellH": 136,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.9352
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/dummy.png",
+   "cellW": 45,
+   "cellH": 76,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8107
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/vellmoor/windmill.png",
+   "cellW": 283,
+   "cellH": 353,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.608,
+    0.8329
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/cider-press.png",
+   "cellW": 89,
+   "cellH": 94,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.507,
+    0.7301
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/barrel-stack.png",
+   "cellW": 59,
+   "cellH": 54,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4126,
+    0.6642
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/produce-table.png",
+   "cellW": 87,
+   "cellH": 64,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.711
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/rain-barrel.png",
+   "cellW": 33,
+   "cellH": 48,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.433,
+    0.7168
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/vellmoor/bread-stand.png",
+   "cellW": 85,
+   "cellH": 98,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5097,
+    0.8341
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/vellmoor/topiary.png",
+   "cellW": 34,
+   "cellH": 58,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8214
+   ],
+   "animated": false
+  },
+  {
+   "path": "characters/creatures/horse-cart.png",
+   "cellW": 238,
+   "cellH": 182,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.721
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/dog.png",
+   "cellW": 45,
+   "cellH": 43,
+   "frames": 6,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.781
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/tethered-horse.png",
+   "cellW": 154,
+   "cellH": 128,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.8018
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/buildings/underways/gate.png",
+   "cellW": 150,
+   "cellH": 175,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8346
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/underways/pipes.png",
+   "cellW": 80,
+   "cellH": 57,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4842,
+    0.8592
+   ],
+   "animated": false
+  },
+  {
+   "path": "fx/ambient/sconce.png",
+   "cellW": 23,
+   "cellH": 41,
+   "frames": 3,
+   "rows": 1,
+   "pivot": [
+    0.4944,
+    1.7924
+   ],
+   "animated": true
+  },
+  {
+   "path": "fx/ambient/chain-lamp.png",
+   "cellW": 19,
+   "cellH": 48,
+   "frames": 3,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    1.9101
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/props/underways/crate.png",
+   "cellW": 38,
+   "cellH": 49,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7512
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/quarrystone/eulalia.png",
+   "cellW": 49,
+   "cellH": 66,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5024,
+    0.6621
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/quarrystone/pampas.png",
+   "cellW": 60,
+   "cellH": 90,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.55,
+    0.7304
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/quarrystone/cerulean-flowers.png",
+   "cellW": 39,
+   "cellH": 41,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7464
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/quarrystone/crimson-flowers.png",
+   "cellW": 41,
+   "cellH": 42,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7318
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/plants/quarrystone/gold-flowers.png",
+   "cellW": 43,
+   "cellH": 43,
+   "frames": 1,
+   "rows": 4,
+   "pivot": [
+    0.5,
+    0.7379
+   ],
+   "animated": true
+  },
+  {
+   "path": "environment/rocks/quarrystone/standing-stone.png",
+   "cellW": 57,
+   "cellH": 116,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4985,
+    0.8306
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/sunken-seams/gate-arch.png",
+   "cellW": 365,
+   "cellH": 360,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.819
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/sunken-seams/ore-cart.png",
+   "cellW": 76,
+   "cellH": 83,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7248
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/sunken-seams/anvil.png",
+   "cellW": 43,
+   "cellH": 55,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4226,
+    0.686
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/oasis/dome.png",
+   "cellW": 263,
+   "cellH": 253,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7184
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/oasis/windhouse.png",
+   "cellW": 231,
+   "cellH": 290,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.778
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/buildings/oasis/lodge.png",
+   "cellW": 271,
+   "cellH": 304,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7601
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/oasis/jars.png",
+   "cellW": 173,
+   "cellH": 161,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5047,
+    0.7978
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/trees/oasis/palm.png",
+   "cellW": 167,
+   "cellH": 172,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.6243,
+    0.9393
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/oasis/date.png",
+   "cellW": 168,
+   "cellH": 184,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4036,
+    0.9426
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/oasis/cart.png",
+   "cellW": 121,
+   "cellH": 103,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7187
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/oasis/mesa.png",
+   "cellW": 177,
+   "cellH": 191,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4981,
+    0.8056
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/oasis/cactus.png",
+   "cellW": 65,
+   "cellH": 78,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.8579
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/oasis/stone.png",
+   "cellW": 48,
+   "cellH": 39,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.5555
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/rocks/oasis/crystal.png",
+   "cellW": 43,
+   "cellH": 53,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.507,
+    0.7915
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/oasis/reeds.png",
+   "cellW": 46,
+   "cellH": 50,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.4546,
+    0.8611
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/plants/oasis/poppy.png",
+   "cellW": 41,
+   "cellH": 37,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5279,
+    0.7725
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/oasis/lamp.png",
+   "cellW": 22,
+   "cellH": 35,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.6367
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/oasis/rugs.png",
+   "cellW": 83,
+   "cellH": 62,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.2689,
+    0.5189
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/oasis/jugs.png",
+   "cellW": 48,
+   "cellH": 74,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.2346,
+    0.3282
+   ],
+   "animated": false
+  },
+  {
+   "path": "environment/props/oasis/pump.png",
+   "cellW": 53,
+   "cellH": 79,
+   "frames": 1,
+   "rows": 1,
+   "pivot": [
+    0.5,
+    0.7871
+   ],
+   "animated": false
+  },
+  {
+   "path": "characters/creatures/ibis.png",
+   "cellW": 105,
+   "cellH": 99,
+   "frames": 8,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.4702
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/creatures/tortoise.png",
+   "cellW": 60,
+   "cellH": 42,
+   "frames": 9,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6683
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/swordsman/twohand.png",
+   "cellW": 172,
+   "cellH": 151,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.4942,
+    0.7049
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/wizard/staff.png",
+   "cellW": 151,
+   "cellH": 137,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6916
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/high-wizard/staff.png",
+   "cellW": 151,
+   "cellH": 137,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6916
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/knight/sword.png",
+   "cellW": 150,
+   "cellH": 139,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.4967,
+    0.693
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/knight/spear.png",
+   "cellW": 165,
+   "cellH": 151,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6808
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/heroes/lord-knight/sword.png",
+   "cellW": 150,
+   "cellH": 139,
+   "frames": 67,
+   "rows": 8,
+   "pivot": [
+    0.4967,
+    0.693
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/ledger-moth.png",
+   "cellW": 111,
+   "cellH": 131,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5045,
+    0.6961
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/sealwax-crawler.png",
+   "cellW": 83,
+   "cellH": 68,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6402
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/doorward.png",
+   "cellW": 113,
+   "cellH": 115,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5044,
+    0.7733
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/gutter-eel.png",
+   "cellW": 95,
+   "cellH": 97,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6433
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/hollow-tenant.png",
+   "cellW": 86,
+   "cellH": 114,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.8425
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/glass-mite.png",
+   "cellW": 89,
+   "cellH": 84,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.5314
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/salt-keeper.png",
+   "cellW": 102,
+   "cellH": 110,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7615
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/bosses/thirst-warden.png",
+   "cellW": 140,
+   "cellH": 168,
+   "frames": 39,
+   "rows": 8,
+   "pivot": [
+    0.4964,
+    0.7309
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/rime-hulk.png",
+   "cellW": 181,
+   "cellH": 203,
+   "frames": 39,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.74
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/shale-hound.png",
+   "cellW": 85,
+   "cellH": 93,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.5244
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/cairn-wisp.png",
+   "cellW": 116,
+   "cellH": 108,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7132
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/reaver-husk.png",
+   "cellW": 132,
+   "cellH": 142,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.4962,
+    0.5791
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/bosses/ashlar-reaver.png",
+   "cellW": 224,
+   "cellH": 242,
+   "frames": 39,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6315
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/barrowback.png",
+   "cellW": 166,
+   "cellH": 179,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6162
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/seam-burrower.png",
+   "cellW": 121,
+   "cellH": 103,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.4532
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/field/kiln-automaton.png",
+   "cellW": 142,
+   "cellH": 135,
+   "frames": 19,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6659
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/bosses/kiln-sovereign.png",
+   "cellW": 226,
+   "cellH": 243,
+   "frames": 39,
+   "rows": 8,
+   "pivot": [
+    0.5022,
+    0.6582
+   ],
+   "animated": true
+  },
+  {
+   "path": "monsters/bosses/echo-of-the-kiln-sovereign.png",
+   "cellW": 226,
+   "cellH": 243,
+   "frames": 39,
+   "rows": 8,
+   "pivot": [
+    0.5022,
+    0.6582
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/apron-v0.png",
+   "cellW": 114,
+   "cellH": 91,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6788
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/field-v0.png",
+   "cellW": 125,
+   "cellH": 108,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.504,
+    0.7968
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/shawl-v0.png",
+   "cellW": 120,
+   "cellH": 106,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7805
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/smock-v0.png",
+   "cellW": 71,
+   "cellH": 78,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7503
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/child-v0.png",
+   "cellW": 70,
+   "cellH": 79,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7601
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/green-v0.png",
+   "cellW": 72,
+   "cellH": 86,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7564
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/shepherd-v0.png",
+   "cellW": 118,
+   "cellH": 105,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7884
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/dyer-v0.png",
+   "cellW": 71,
+   "cellH": 81,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7033
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/carpenter-v0.png",
+   "cellW": 71,
+   "cellH": 78,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7284
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/traveller-v0.png",
+   "cellW": 120,
+   "cellH": 106,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7874
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/mason-v0.png",
+   "cellW": 74,
+   "cellH": 82,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7233
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/guard-v0.png",
+   "cellW": 133,
+   "cellH": 120,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.4962,
+    0.7745
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/guard-officer-v0.png",
+   "cellW": 133,
+   "cellH": 119,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7787
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/porter-v0.png",
+   "cellW": 74,
+   "cellH": 82,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7233
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/merchant-v0.png",
+   "cellW": 73,
+   "cellH": 85,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7433
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/noble-v0.png",
+   "cellW": 111,
+   "cellH": 95,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.6983
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/father-v0.png",
+   "cellW": 120,
+   "cellH": 106,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7874
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/mother-v0.png",
+   "cellW": 71,
+   "cellH": 81,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7033
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/child-city-v0.png",
+   "cellW": 70,
+   "cellH": 79,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7601
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/smith-v0.png",
+   "cellW": 74,
+   "cellH": 80,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.719
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/gardener-v0.png",
+   "cellW": 120,
+   "cellH": 106,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7874
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/patron-v0.png",
+   "cellW": 71,
+   "cellH": 80,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7396
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/reg-clerk-v0.png",
+   "cellW": 73,
+   "cellH": 80,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.736
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/reg-swordsman-v0.png",
+   "cellW": 120,
+   "cellH": 102,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5042,
+    0.8104
+   ],
+   "animated": true
+  },
+  {
+   "path": "characters/townsfolk/reg-mage-v0.png",
+   "cellW": 122,
+   "cellH": 107,
+   "frames": 12,
+   "rows": 8,
+   "pivot": [
+    0.5,
+    0.7871
+   ],
+   "animated": true
+  }
+ ]
+}

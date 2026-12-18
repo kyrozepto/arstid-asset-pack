@@ -1,0 +1,13 @@
+{
+  "name": "leeks",
+  "image": "leeks.png",
+  "cellW": 35,
+  "cellH": 37,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4934,
+    0.7124
+  ]
+}

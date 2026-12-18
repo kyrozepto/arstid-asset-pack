@@ -1,0 +1,13 @@
+{
+  "name": "tree-autumn",
+  "image": "tree-autumn.png",
+  "cellW": 163,
+  "cellH": 189,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5172,
+    0.917
+  ]
+}

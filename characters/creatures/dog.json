@@ -1,0 +1,13 @@
+{
+  "name": "dog",
+  "image": "dog.png",
+  "cellW": 45,
+  "cellH": 43,
+  "frames": 6,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.781
+  ]
+}

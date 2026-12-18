@@ -1,0 +1,13 @@
+{
+  "name": "oven",
+  "image": "oven.png",
+  "cellW": 95,
+  "cellH": 128,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5277,
+    0.813
+  ]
+}

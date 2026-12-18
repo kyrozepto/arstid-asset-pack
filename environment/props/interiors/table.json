@@ -1,0 +1,13 @@
+{
+  "name": "table",
+  "image": "table.png",
+  "cellW": 66,
+  "cellH": 59,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5383,
+    0.6232
+  ]
+}

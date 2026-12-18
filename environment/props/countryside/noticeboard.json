@@ -1,0 +1,13 @@
+{
+  "name": "noticeboard",
+  "image": "noticeboard.png",
+  "cellW": 96,
+  "cellH": 114,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4915,
+    0.7898
+  ]
+}

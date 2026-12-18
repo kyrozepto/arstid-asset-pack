@@ -1,0 +1,13 @@
+{
+  "name": "herb-patch",
+  "image": "herb-patch.png",
+  "cellW": 45,
+  "cellH": 43,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4413,
+    0.6711
+  ]
+}

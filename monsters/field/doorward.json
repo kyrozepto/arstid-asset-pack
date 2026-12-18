@@ -1,0 +1,59 @@
+{
+  "name": "doorward",
+  "image": "doorward.png",
+  "cellW": 113,
+  "cellH": 115,
+  "frames": 19,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5044,
+    0.7733
+  ],
+  "clips": {
+    "idle": {
+      "from": 0,
+      "count": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "move": {
+      "from": 4,
+      "count": 4,
+      "fps": 9,
+      "loop": true
+    },
+    "attack": {
+      "from": 8,
+      "count": 5,
+      "times": [
+        0.19,
+        0.19,
+        0.1,
+        0.09,
+        0.15
+      ],
+      "loop": false
+    },
+    "hurt": {
+      "from": 13,
+      "count": 2,
+      "times": [
+        0.09,
+        0.13
+      ],
+      "loop": false
+    },
+    "die": {
+      "from": 15,
+      "count": 4,
+      "times": [
+        0.1,
+        0.12,
+        0.14,
+        0.2
+      ],
+      "loop": false
+    }
+  }
+}

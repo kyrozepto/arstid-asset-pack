@@ -1,0 +1,13 @@
+{
+  "name": "stepping-stone",
+  "image": "stepping-stone.png",
+  "cellW": 38,
+  "cellH": 22,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5216,
+    0.5183
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "mill",
+  "image": "mill.png",
+  "cellW": 234,
+  "cellH": 218,
+  "frames": 8,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.5
+  ]
+}

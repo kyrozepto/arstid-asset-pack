@@ -1,0 +1,13 @@
+{
+  "name": "rail-fence",
+  "image": "rail-fence.png",
+  "cellW": 76,
+  "cellH": 76,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.697
+  ]
+}

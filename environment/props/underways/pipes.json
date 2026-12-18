@@ -1,0 +1,13 @@
+{
+  "name": "pipes",
+  "image": "pipes.png",
+  "cellW": 80,
+  "cellH": 57,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4842,
+    0.8592
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cart",
+  "image": "cart.png",
+  "cellW": 89,
+  "cellH": 93,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.532,
+    0.6793
+  ]
+}

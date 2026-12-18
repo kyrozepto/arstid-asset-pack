@@ -1,0 +1,13 @@
+{
+  "name": "bin",
+  "image": "bin.png",
+  "cellW": 50,
+  "cellH": 57,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4686,
+    0.7772
+  ]
+}

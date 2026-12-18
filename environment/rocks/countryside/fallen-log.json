@@ -1,0 +1,13 @@
+{
+  "name": "fallen-log",
+  "image": "fallen-log.png",
+  "cellW": 98,
+  "cellH": 57,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5097,
+    0.6825
+  ]
+}

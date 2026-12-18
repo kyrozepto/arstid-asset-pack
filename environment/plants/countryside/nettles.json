@@ -1,0 +1,13 @@
+{
+  "name": "nettles",
+  "image": "nettles.png",
+  "cellW": 27,
+  "cellH": 29,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5883,
+    0.8079
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "trough",
+  "image": "trough.png",
+  "cellW": 56,
+  "cellH": 54,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.6556
+  ]
+}

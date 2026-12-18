@@ -1,0 +1,13 @@
+{
+  "name": "cabbages",
+  "image": "cabbages.png",
+  "cellW": 34,
+  "cellH": 31,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4655,
+    0.5821
+  ]
+}

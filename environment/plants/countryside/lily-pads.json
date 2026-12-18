@@ -1,0 +1,13 @@
+{
+  "name": "lily-pads",
+  "image": "lily-pads.png",
+  "cellW": 56,
+  "cellH": 36,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.5067
+  ]
+}

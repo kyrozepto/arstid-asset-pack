@@ -1,0 +1,13 @@
+{
+  "name": "low-wall-a",
+  "image": "low-wall-a.png",
+  "cellW": 35,
+  "cellH": 57,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5347,
+    0.6708
+  ]
+}

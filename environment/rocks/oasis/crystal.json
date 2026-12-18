@@ -1,0 +1,13 @@
+{
+  "name": "crystal",
+  "image": "crystal.png",
+  "cellW": 43,
+  "cellH": 53,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.507,
+    0.7915
+  ]
+}

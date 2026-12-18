@@ -1,0 +1,13 @@
+{
+  "name": "market-stall-a",
+  "image": "market-stall-a.png",
+  "cellW": 132,
+  "cellH": 144,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.7585
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "giant-tree",
+  "image": "giant-tree.png",
+  "cellW": 311,
+  "cellH": 414,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5068,
+    0.798
+  ]
+}

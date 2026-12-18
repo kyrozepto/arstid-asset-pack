@@ -1,0 +1,13 @@
+{
+  "name": "rain-barrel",
+  "image": "rain-barrel.png",
+  "cellW": 33,
+  "cellH": 48,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.433,
+    0.7168
+  ]
+}

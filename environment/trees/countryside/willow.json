@@ -1,0 +1,13 @@
+{
+  "name": "willow",
+  "image": "willow.png",
+  "cellW": 162,
+  "cellH": 177,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5016,
+    0.9032
+  ]
+}

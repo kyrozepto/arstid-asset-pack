@@ -1,0 +1,13 @@
+{
+  "name": "standing-stone",
+  "image": "standing-stone.png",
+  "cellW": 57,
+  "cellH": 116,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4985,
+    0.8306
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "name": "field-v0",
+  "image": "field-v0.png",
+  "cellW": 125,
+  "cellH": 108,
+  "frames": 12,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.504,
+    0.7968
+  ],
+  "clips": {
+    "idle": {
+      "from": 0,
+      "count": 2,
+      "fps": 2,
+      "loop": true
+    },
+    "walk": {
+      "from": 2,
+      "count": 4,
+      "fps": 6.5,
+      "loop": true
+    },
+    "chat": {
+      "from": 6,
+      "count": 2,
+      "fps": 3,
+      "loop": true
+    },
+    "rest": {
+      "from": 8,
+      "count": 2,
+      "fps": 2,
+      "loop": true
+    },
+    "seated": {
+      "from": 10,
+      "count": 2,
+      "times": [
+        2.6,
+        1.8
+      ],
+      "loop": true
+    }
+  }
+}

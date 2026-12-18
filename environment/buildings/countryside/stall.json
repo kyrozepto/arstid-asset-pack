@@ -1,0 +1,13 @@
+{
+  "name": "stall",
+  "image": "stall.png",
+  "cellW": 149,
+  "cellH": 146,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5461,
+    0.7314
+  ]
+}

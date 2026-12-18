@@ -1,0 +1,13 @@
+{
+  "name": "cattail",
+  "image": "cattail.png",
+  "cellW": 27,
+  "cellH": 50,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5348,
+    0.7845
+  ]
+}

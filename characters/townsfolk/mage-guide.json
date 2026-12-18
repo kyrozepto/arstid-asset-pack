@@ -1,0 +1,38 @@
+{
+  "name": "mage-guide",
+  "image": "mage-guide.png",
+  "cellW": 122,
+  "cellH": 101,
+  "frames": 20,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.777
+  ],
+  "clips": {
+    "idle": {
+      "from": 0,
+      "count": 4,
+      "fps": 4,
+      "loop": true
+    },
+    "greet": {
+      "from": 4,
+      "count": 4,
+      "times": [
+        0.12,
+        0.1,
+        0.12,
+        0.2
+      ],
+      "loop": false
+    },
+    "sit": {
+      "from": 8,
+      "count": 4,
+      "fps": 2.5,
+      "loop": true
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "bush",
+  "image": "bush.png",
+  "cellW": 71,
+  "cellH": 59,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4742,
+    0.8004
+  ]
+}

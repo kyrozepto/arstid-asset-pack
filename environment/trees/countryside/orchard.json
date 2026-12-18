@@ -1,0 +1,13 @@
+{
+  "name": "orchard",
+  "image": "orchard.png",
+  "cellW": 132,
+  "cellH": 146,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5274,
+    0.9314
+  ]
+}

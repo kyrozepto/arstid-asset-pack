@@ -1,0 +1,13 @@
+{
+  "name": "arch",
+  "image": "arch.png",
+  "cellW": 294,
+  "cellH": 151,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.4836
+  ]
+}

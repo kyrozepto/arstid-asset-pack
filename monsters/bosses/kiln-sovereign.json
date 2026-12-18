@@ -1,0 +1,107 @@
+{
+  "name": "kiln-sovereign",
+  "image": "kiln-sovereign.png",
+  "cellW": 226,
+  "cellH": 243,
+  "frames": 39,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5022,
+    0.6582
+  ],
+  "clips": {
+    "idle": {
+      "from": 0,
+      "count": 4,
+      "fps": 5,
+      "loop": true
+    },
+    "move": {
+      "from": 4,
+      "count": 4,
+      "fps": 9,
+      "loop": true
+    },
+    "attack": {
+      "from": 8,
+      "count": 5,
+      "times": [
+        0.19,
+        0.19,
+        0.1,
+        0.09,
+        0.15
+      ],
+      "loop": false
+    },
+    "hurt": {
+      "from": 13,
+      "count": 2,
+      "times": [
+        0.09,
+        0.13
+      ],
+      "loop": false
+    },
+    "die": {
+      "from": 15,
+      "count": 4,
+      "times": [
+        0.1,
+        0.12,
+        0.14,
+        0.2
+      ],
+      "loop": false
+    },
+    "sweep": {
+      "from": 19,
+      "count": 5,
+      "times": [
+        0.18,
+        0.18,
+        0.1,
+        0.1,
+        0.16
+      ],
+      "loop": false
+    },
+    "channel": {
+      "from": 24,
+      "count": 5,
+      "times": [
+        0.2,
+        0.2,
+        0.14,
+        0.14,
+        0.18
+      ],
+      "loop": false
+    },
+    "charge": {
+      "from": 29,
+      "count": 5,
+      "times": [
+        0.22,
+        0.22,
+        0.12,
+        0.12,
+        0.18
+      ],
+      "loop": false
+    },
+    "fissure": {
+      "from": 34,
+      "count": 5,
+      "times": [
+        0.18,
+        0.18,
+        0.1,
+        0.1,
+        0.16
+      ],
+      "loop": false
+    }
+  }
+}

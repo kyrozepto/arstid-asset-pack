@@ -1,0 +1,13 @@
+{
+  "name": "jars",
+  "image": "jars.png",
+  "cellW": 173,
+  "cellH": 161,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5047,
+    0.7978
+  ]
+}

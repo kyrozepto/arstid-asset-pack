@@ -1,0 +1,13 @@
+{
+  "name": "garden-house",
+  "image": "garden-house.png",
+  "cellW": 194,
+  "cellH": 220,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.515,
+    0.7646
+  ]
+}

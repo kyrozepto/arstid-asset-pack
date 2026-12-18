@@ -1,0 +1,13 @@
+{
+  "name": "palm",
+  "image": "palm.png",
+  "cellW": 167,
+  "cellH": 172,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.6243,
+    0.9393
+  ]
+}

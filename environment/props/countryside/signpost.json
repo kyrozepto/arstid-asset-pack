@@ -1,0 +1,13 @@
+{
+  "name": "signpost",
+  "image": "signpost.png",
+  "cellW": 100,
+  "cellH": 73,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4582,
+    0.8988
+  ]
+}

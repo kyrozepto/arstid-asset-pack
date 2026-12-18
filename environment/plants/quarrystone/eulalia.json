@@ -1,0 +1,13 @@
+{
+  "name": "eulalia",
+  "image": "eulalia.png",
+  "cellW": 49,
+  "cellH": 66,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5024,
+    0.6621
+  ]
+}

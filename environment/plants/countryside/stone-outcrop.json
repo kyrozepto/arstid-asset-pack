@@ -1,0 +1,13 @@
+{
+  "name": "stone-outcrop",
+  "image": "stone-outcrop.png",
+  "cellW": 97,
+  "cellH": 86,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5216,
+    0.6492
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "cat",
+  "image": "cat.png",
+  "cellW": 33,
+  "cellH": 38,
+  "frames": 6,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.6758
+  ]
+}

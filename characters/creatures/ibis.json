@@ -1,0 +1,13 @@
+{
+  "name": "ibis",
+  "image": "ibis.png",
+  "cellW": 105,
+  "cellH": 99,
+  "frames": 8,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.4702
+  ]
+}

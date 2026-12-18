@@ -1,0 +1,13 @@
+{
+  "name": "cairn",
+  "image": "cairn.png",
+  "cellW": 51,
+  "cellH": 47,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4666,
+    0.7102
+  ]
+}

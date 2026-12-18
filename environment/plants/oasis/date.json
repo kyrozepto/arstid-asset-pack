@@ -1,0 +1,13 @@
+{
+  "name": "date",
+  "image": "date.png",
+  "cellW": 168,
+  "cellH": 184,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4036,
+    0.9426
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "dry-wall",
+  "image": "dry-wall.png",
+  "cellW": 75,
+  "cellH": 70,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.6632
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "ore-vein",
+  "image": "ore-vein.png",
+  "cellW": 101,
+  "cellH": 75,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.472,
+    0.666
+  ]
+}

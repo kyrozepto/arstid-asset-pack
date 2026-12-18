@@ -1,0 +1,13 @@
+{
+  "name": "pampas",
+  "image": "pampas.png",
+  "cellW": 60,
+  "cellH": 90,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.55,
+    0.7304
+  ]
+}

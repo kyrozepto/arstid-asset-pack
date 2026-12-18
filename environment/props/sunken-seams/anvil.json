@@ -1,0 +1,13 @@
+{
+  "name": "anvil",
+  "image": "anvil.png",
+  "cellW": 43,
+  "cellH": 55,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4226,
+    0.686
+  ]
+}

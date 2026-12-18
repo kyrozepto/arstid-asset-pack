@@ -1,0 +1,13 @@
+{
+  "name": "brazier",
+  "image": "brazier.png",
+  "cellW": 31,
+  "cellH": 53,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5643,
+    0.8071
+  ]
+}

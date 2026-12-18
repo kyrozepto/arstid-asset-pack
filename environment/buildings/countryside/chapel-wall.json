@@ -1,0 +1,13 @@
+{
+  "name": "chapel-wall",
+  "image": "chapel-wall.png",
+  "cellW": 129,
+  "cellH": 139,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5469,
+    0.7904
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "tree",
+  "image": "tree.png",
+  "cellW": 157,
+  "cellH": 189,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4782,
+    0.9162
+  ]
+}

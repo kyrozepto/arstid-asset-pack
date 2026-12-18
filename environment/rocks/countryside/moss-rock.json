@@ -1,0 +1,13 @@
+{
+  "name": "moss-rock",
+  "image": "moss-rock.png",
+  "cellW": 87,
+  "cellH": 68,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.6401
+  ]
+}

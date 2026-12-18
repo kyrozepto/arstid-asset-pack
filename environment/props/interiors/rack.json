@@ -1,0 +1,13 @@
+{
+  "name": "rack",
+  "image": "rack.png",
+  "cellW": 56,
+  "cellH": 72,
+  "frames": 2,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.8174
+  ]
+}

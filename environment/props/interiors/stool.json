@@ -1,0 +1,13 @@
+{
+  "name": "stool",
+  "image": "stool.png",
+  "cellW": 27,
+  "cellH": 32,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4228,
+    0.6282
+  ]
+}

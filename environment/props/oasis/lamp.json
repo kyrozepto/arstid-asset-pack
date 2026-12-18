@@ -1,0 +1,13 @@
+{
+  "name": "lamp",
+  "image": "lamp.png",
+  "cellW": 22,
+  "cellH": 35,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.6367
+  ]
+}

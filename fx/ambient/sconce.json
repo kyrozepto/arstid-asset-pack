@@ -1,0 +1,13 @@
+{
+  "name": "sconce",
+  "image": "sconce.png",
+  "cellW": 23,
+  "cellH": 41,
+  "frames": 3,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4944,
+    1.7924
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "loom",
+  "image": "loom.png",
+  "cellW": 76,
+  "cellH": 86,
+  "frames": 4,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5042,
+    0.7381
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "rope-coil",
+  "image": "rope-coil.png",
+  "cellW": 35,
+  "cellH": 27,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.447,
+    0.5865
+  ]
+}

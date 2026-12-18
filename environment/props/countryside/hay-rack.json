@@ -1,0 +1,13 @@
+{
+  "name": "hay-rack",
+  "image": "hay-rack.png",
+  "cellW": 62,
+  "cellH": 64,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.6982
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "barrel-stack",
+  "image": "barrel-stack.png",
+  "cellW": 59,
+  "cellH": 54,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4126,
+    0.6642
+  ]
+}

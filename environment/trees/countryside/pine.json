@@ -1,0 +1,13 @@
+{
+  "name": "pine",
+  "image": "pine.png",
+  "cellW": 106,
+  "cellH": 168,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5012,
+    0.9493
+  ]
+}

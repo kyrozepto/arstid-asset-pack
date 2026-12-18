@@ -1,0 +1,13 @@
+{
+  "name": "pump",
+  "image": "pump.png",
+  "cellW": 50,
+  "cellH": 71,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5678,
+    0.694
+  ]
+}

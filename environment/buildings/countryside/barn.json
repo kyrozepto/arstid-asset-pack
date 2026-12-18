@@ -1,0 +1,13 @@
+{
+  "name": "barn",
+  "image": "barn.png",
+  "cellW": 279,
+  "cellH": 288,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.7317
+  ]
+}

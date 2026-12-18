@@ -1,0 +1,13 @@
+{
+  "name": "rock-large",
+  "image": "rock-large.png",
+  "cellW": 82,
+  "cellH": 67,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5272,
+    0.6136
+  ]
+}

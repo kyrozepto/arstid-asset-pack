@@ -1,0 +1,13 @@
+{
+  "name": "moss-boulder",
+  "image": "moss-boulder.png",
+  "cellW": 77,
+  "cellH": 76,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.526,
+    0.6634
+  ]
+}

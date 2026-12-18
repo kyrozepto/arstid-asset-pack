@@ -1,0 +1,13 @@
+{
+  "name": "urn",
+  "image": "urn.png",
+  "cellW": 36,
+  "cellH": 58,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4722,
+    0.8212
+  ]
+}

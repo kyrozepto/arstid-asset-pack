@@ -1,0 +1,13 @@
+{
+  "name": "hen",
+  "image": "hen.png",
+  "cellW": 40,
+  "cellH": 37,
+  "frames": 6,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.6638
+  ]
+}

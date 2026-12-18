@@ -1,0 +1,13 @@
+{
+  "name": "jugs",
+  "image": "jugs.png",
+  "cellW": 48,
+  "cellH": 74,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.2346,
+    0.3282
+  ]
+}

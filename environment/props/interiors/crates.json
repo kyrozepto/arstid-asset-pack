@@ -1,0 +1,13 @@
+{
+  "name": "crates",
+  "image": "crates.png",
+  "cellW": 41,
+  "cellH": 53,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5085,
+    0.7365
+  ]
+}

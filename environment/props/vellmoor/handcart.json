@@ -1,0 +1,13 @@
+{
+  "name": "handcart",
+  "image": "handcart.png",
+  "cellW": 88,
+  "cellH": 99,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5676,
+    0.613
+  ]
+}

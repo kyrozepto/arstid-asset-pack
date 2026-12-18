@@ -1,0 +1,13 @@
+{
+  "name": "pillar",
+  "image": "pillar.png",
+  "cellW": 67,
+  "cellH": 159,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5237,
+    0.8711
+  ]
+}

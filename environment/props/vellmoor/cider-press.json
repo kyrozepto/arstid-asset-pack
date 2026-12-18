@@ -1,0 +1,13 @@
+{
+  "name": "cider-press",
+  "image": "cider-press.png",
+  "cellW": 89,
+  "cellH": 94,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.507,
+    0.7301
+  ]
+}

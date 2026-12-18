@@ -1,0 +1,13 @@
+{
+  "name": "mushrooms",
+  "image": "mushrooms.png",
+  "cellW": 20,
+  "cellH": 18,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.3756,
+    0.717
+  ]
+}

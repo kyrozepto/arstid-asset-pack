@@ -1,0 +1,13 @@
+{
+  "name": "produce-table",
+  "image": "produce-table.png",
+  "cellW": 87,
+  "cellH": 64,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.711
+  ]
+}

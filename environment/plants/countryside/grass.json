@@ -1,0 +1,13 @@
+{
+  "name": "grass",
+  "image": "grass.png",
+  "cellW": 22,
+  "cellH": 31,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.7679
+  ]
+}

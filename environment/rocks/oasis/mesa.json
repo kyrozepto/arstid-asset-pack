@@ -1,0 +1,13 @@
+{
+  "name": "mesa",
+  "image": "mesa.png",
+  "cellW": 177,
+  "cellH": 191,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4981,
+    0.8056
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "fallen-arch",
+  "image": "fallen-arch.png",
+  "cellW": 122,
+  "cellH": 54,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4848,
+    0.5829
+  ]
+}

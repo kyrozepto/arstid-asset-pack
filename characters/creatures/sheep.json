@@ -1,0 +1,13 @@
+{
+  "name": "sheep",
+  "image": "sheep.png",
+  "cellW": 55,
+  "cellH": 49,
+  "frames": 20,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.7705
+  ]
+}

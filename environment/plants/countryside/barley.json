@@ -1,0 +1,13 @@
+{
+  "name": "barley",
+  "image": "barley.png",
+  "cellW": 22,
+  "cellH": 32,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5402,
+    0.7842
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "rugs",
+  "image": "rugs.png",
+  "cellW": 83,
+  "cellH": 62,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.2689,
+    0.5189
+  ]
+}

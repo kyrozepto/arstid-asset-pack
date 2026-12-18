@@ -1,0 +1,13 @@
+{
+  "name": "beehive",
+  "image": "beehive.png",
+  "cellW": 42,
+  "cellH": 58,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.7588
+  ]
+}

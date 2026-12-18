@@ -1,0 +1,13 @@
+{
+  "name": "butterfly",
+  "image": "butterfly.png",
+  "cellW": 19,
+  "cellH": 16,
+  "frames": 2,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4855,
+    0.5536
+  ]
+}

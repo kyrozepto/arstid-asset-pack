@@ -1,0 +1,13 @@
+{
+  "name": "windhouse",
+  "image": "windhouse.png",
+  "cellW": 231,
+  "cellH": 290,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.778
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "sacks",
+  "image": "sacks.png",
+  "cellW": 42,
+  "cellH": 39,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5557,
+    0.7171
+  ]
+}

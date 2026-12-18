@@ -1,0 +1,13 @@
+{
+  "name": "poppy",
+  "image": "poppy.png",
+  "cellW": 41,
+  "cellH": 37,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5279,
+    0.7725
+  ]
+}

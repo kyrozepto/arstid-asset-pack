@@ -1,0 +1,13 @@
+{
+  "name": "tower",
+  "image": "tower.png",
+  "cellW": 149,
+  "cellH": 314,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5336,
+    0.8579
+  ]
+}

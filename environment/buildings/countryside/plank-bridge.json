@@ -1,0 +1,13 @@
+{
+  "name": "plank-bridge",
+  "image": "plank-bridge.png",
+  "cellW": 121,
+  "cellH": 92,
+  "frames": 1,
+  "rows": 4,
+  "rowMeaning": "variants",
+  "pivot": [
+    0.5,
+    0.5923
+  ]
+}

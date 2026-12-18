@@ -1,0 +1,13 @@
+{
+  "name": "camp-kettle",
+  "image": "camp-kettle.png",
+  "cellW": 37,
+  "cellH": 44,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5031,
+    0.6686
+  ]
+}

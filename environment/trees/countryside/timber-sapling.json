@@ -1,0 +1,13 @@
+{
+  "name": "timber-sapling",
+  "image": "timber-sapling.png",
+  "cellW": 69,
+  "cellH": 70,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.3098,
+    0.7383
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "birch",
+  "image": "birch.png",
+  "cellW": 136,
+  "cellH": 177,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4994,
+    0.9168
+  ]
+}

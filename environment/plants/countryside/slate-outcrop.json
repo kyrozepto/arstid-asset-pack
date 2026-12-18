@@ -1,0 +1,13 @@
+{
+  "name": "slate-outcrop",
+  "image": "slate-outcrop.png",
+  "cellW": 72,
+  "cellH": 78,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4904,
+    0.6184
+  ]
+}

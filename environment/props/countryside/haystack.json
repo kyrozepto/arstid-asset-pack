@@ -1,0 +1,13 @@
+{
+  "name": "haystack",
+  "image": "haystack.png",
+  "cellW": 68,
+  "cellH": 83,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5,
+    0.7218
+  ]
+}

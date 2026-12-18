@@ -1,0 +1,13 @@
+{
+  "name": "fern",
+  "image": "fern.png",
+  "cellW": 54,
+  "cellH": 38,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4899,
+    0.6865
+  ]
+}

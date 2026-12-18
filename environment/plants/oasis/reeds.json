@@ -1,0 +1,13 @@
+{
+  "name": "reeds",
+  "image": "reeds.png",
+  "cellW": 46,
+  "cellH": 50,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4546,
+    0.8611
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "meal-fire",
+  "image": "meal-fire.png",
+  "cellW": 96,
+  "cellH": 59,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5526,
+    0.579
+  ]
+}

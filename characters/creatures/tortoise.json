@@ -1,0 +1,13 @@
+{
+  "name": "tortoise",
+  "image": "tortoise.png",
+  "cellW": 60,
+  "cellH": 42,
+  "frames": 9,
+  "rows": 8,
+  "rowMeaning": "facing directions",
+  "pivot": [
+    0.5,
+    0.6683
+  ]
+}

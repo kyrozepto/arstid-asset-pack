@@ -1,0 +1,13 @@
+{
+  "name": "windmill",
+  "image": "windmill.png",
+  "cellW": 283,
+  "cellH": 353,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.608,
+    0.8329
+  ]
+}

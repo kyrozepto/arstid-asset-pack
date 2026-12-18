@@ -1,0 +1,13 @@
+{
+  "name": "tenement",
+  "image": "tenement.png",
+  "cellW": 481,
+  "cellH": 600,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5004,
+    0.7797
+  ]
+}

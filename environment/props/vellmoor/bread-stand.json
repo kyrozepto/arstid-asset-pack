@@ -1,0 +1,13 @@
+{
+  "name": "bread-stand",
+  "image": "bread-stand.png",
+  "cellW": 85,
+  "cellH": 98,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.5097,
+    0.8341
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "name": "old-pier",
+  "image": "old-pier.png",
+  "cellW": 87,
+  "cellH": 103,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.492,
+    0.7593
+  ]
+}

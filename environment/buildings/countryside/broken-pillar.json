@@ -1,0 +1,13 @@
+{
+  "name": "broken-pillar",
+  "image": "broken-pillar.png",
+  "cellW": 72,
+  "cellH": 79,
+  "frames": 1,
+  "rows": 1,
+  "rowMeaning": "single row",
+  "pivot": [
+    0.4295,
+    0.6812
+  ]
+}
